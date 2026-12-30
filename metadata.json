@@ -1,0 +1,6 @@
+{
+  "name": "Tiger Data",
+  "description": "Postgres for sensor and machine data. Creators of TimescaleDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

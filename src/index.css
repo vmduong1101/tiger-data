@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #0a0a0c;
+  overflow-x: clip;
+}
+
+.navigation-hero-and-trusted-root,
+.machine-data-scale-root,
+.machine-data-primitives-root,
+.customer-stories-root,
+.our-partners-root,
+.start-building-or-migrate-root,
+.footer-root {
+  isolation: isolate;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.navigation-hero-and-trusted-root {
+  z-index: 20;
+}
+
+.navigation-hero-and-trusted-root:has(.mobile-menu),
+.footer-root:has(.privacy-overlay) {
+  z-index: 50;
+}
+
+:where(
+  .navigation-hero-and-trusted-root,
+  .machine-data-scale-root,
+  .machine-data-primitives-root,
+  .customer-stories-root,
+  .our-partners-root,
+  .start-building-or-migrate-root,
+  .footer-root
+) :where(ol, ul) {
+  list-style: revert;
+  margin: revert;
+  padding: revert;
+}
+
+:where(
+  .navigation-hero-and-trusted-root,
+  .machine-data-scale-root,
+  .machine-data-primitives-root,
+  .customer-stories-root,
+  .our-partners-root,
+  .start-building-or-migrate-root,
+  .footer-root
+) :where(h1, h2, h3, h4, h5, h6) {
+  font-size: revert;
+  font-weight: revert;
+  margin: revert;
+}
+
+:where(
+  .navigation-hero-and-trusted-root,
+  .machine-data-scale-root,
+  .machine-data-primitives-root,
+  .customer-stories-root,
+  .our-partners-root,
+  .start-building-or-migrate-root,
+  .footer-root
+) :where(p, blockquote, figure) {
+  margin: revert;
+}
+
+:where(
+  .navigation-hero-and-trusted-root,
+  .machine-data-scale-root,
+  .machine-data-primitives-root,
+  .customer-stories-root,
+  .our-partners-root,
+  .start-building-or-migrate-root,
+  .footer-root
+) :where(img, video) {
+  max-width: revert;
+  height: revert;
+}

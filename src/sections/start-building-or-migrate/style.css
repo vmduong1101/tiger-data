@@ -1,0 +1,27 @@
+@font-face{font-family:GeistSans;src:url('https://assets.21st.dev/42nd/studio/8ea286364a319ca5b5103e6d1c4fbffdeeb4d00ebcedbcd4a45bdb2cc6d77a66/assets/geist-sans.woff2') format('woff2');font-display:swap;font-weight:100 900}
+
+@scope (.start-building-or-migrate-root) {
+*{box-sizing:border-box}
+:scope{margin:0;background:#fff;color:#0a0a0c;font-family:GeistSans,Arial,sans-serif}
+.build-section{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px;padding:16px 16px 80px;opacity:0;transform:translateY(70px);transition:opacity 1s cubic-bezier(.4,0,.2,1),transform 1s cubic-bezier(.4,0,.2,1)}
+.build-section.is-visible{opacity:1;transform:none}
+.heading-wrap{max-width:1150px;text-align:center}
+h2{font-size:44px;line-height:1.2;letter-spacing:-.03em;font-weight:700;margin:0}
+.actions{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:20px;width:100%}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:12px 20px;border:1px solid transparent;border-radius:4px;font-size:16px;line-height:24px;text-decoration:none;white-space:nowrap;transition:color .3s cubic-bezier(.4,0,.2,1),background-color .3s cubic-bezier(.4,0,.2,1),border-color .3s cubic-bezier(.4,0,.2,1)}
+.button>span:first-child{font-weight:600}
+.trial{background:#0a0a0c;color:#fff}
+.trial:hover,.trial:active{background:#1a1a1d}
+.arrow{width:24px;height:24px;padding:4px;border-radius:2px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;background:#1a1a1d;transition:background-color .3s cubic-bezier(.4,0,.2,1)}
+.arrow svg{width:100%;height:100%;fill:#fff}
+.trial:hover .arrow{background:#27272a}
+.trial:active .arrow{background:#3f3f46}
+.sales{color:#0a0a0c;background:#fff;border-color:#ccccd5}
+.sales:hover{border-color:#1a1a1d}
+.sales:active{background:#f4f4f5}
+.button:focus-visible{outline:2px solid transparent;box-shadow:inset 0 0 0 2px #a1a1aa}
+.sales:focus-visible{background:white}
+@media(min-width:768px){.build-section{padding-left:60px;padding-right:60px}.actions{flex-direction:row;width:auto}}
+@media(min-width:1024px){.build-section{padding-top:60px;margin-bottom:40px}h2{font-size:80px;line-height:1.1}.button{min-width:200px}}
+:scope{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+}
